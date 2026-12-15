@@ -32,8 +32,10 @@
         RECOMMENDATION_ITEM_SELECTOR
     ].join(', ');
 
-    const DELIVERY_ICON_SELECTOR =
-        '[data-icon-name="delivery"]';
+    const DELIVERY_ICON_SELECTOR = [
+        '[data-icon-name="delivery"]',
+        '[data-icon-name="localshipping"]'
+    ].join(', ');
 
     /*
      * Ссылки продавцов:
